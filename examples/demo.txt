@@ -1,0 +1,13 @@
+driver 7 "Cab Seven" 0 3 4
+passenger 11 "Rider One" 1000000011
+passenger 12 "Rider Two" 1000000012
+race 0 0 0 11 12
+history
+finish 1 2.50
+earnings 7
+range 11 12
+available
+top
+pair
+audit
+quit

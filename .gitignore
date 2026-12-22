@@ -1,0 +1,4 @@
+/build/
+*.db
+*.tmp
+data.txt
